@@ -1,0 +1,10 @@
+#build results
+bin/
+obj/    
+
+# vs code settings
+.vscode/    
+.vs/
+*.user/
+*.suo
+*.sln.docstates
